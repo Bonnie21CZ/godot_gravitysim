@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c2vyl44751f1l"]
+
+[ext_resource type="Script" uid="uid://bf8pw6epqsilc" path="res://scripts/particle.gd" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=541770766]
+position = Vector2(174, 368)
+script = ExtResource("1_o5qli")
